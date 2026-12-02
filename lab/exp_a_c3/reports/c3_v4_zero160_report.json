@@ -1,0 +1,269 @@
+{
+  "exp_id": "E16_ZeroCtrl_160st",
+  "name": "LaMosca-C3 v4 ZeroInit (160st)",
+  "steps": 160,
+  "ft_steps": 25,
+  "fast_init": false,
+  "total_params": 1988,
+  "datasets": {
+    "still_photo": {
+      "wall_sec": 74.0,
+      "points": [
+        {
+          "param": "lam=4.0e-03",
+          "bytes": 7982,
+          "net_arm_bytes": 1704,
+          "latent_bytes": 6259,
+          "bpp": 1.039323,
+          "psnr_rgb": 27.7555,
+          "psnr_y": 28.5896,
+          "ssim": 0.84765,
+          "step0_psnr": 11.54,
+          "enc_sec": 67.5,
+          "enc_fps": 0.0148,
+          "dec_fps": 1.18,
+          "ent_ms": 736.32,
+          "syn_ms": 99.85,
+          "syn_fps": 10.01
+        },
+        {
+          "param": "lam=1.2e-03",
+          "bytes": 11823,
+          "net_arm_bytes": 1735,
+          "latent_bytes": 10069,
+          "bpp": 1.539453,
+          "psnr_rgb": 29.1391,
+          "psnr_y": 30.606,
+          "ssim": 0.89551,
+          "step0_psnr": 11.44,
+          "enc_sec": 67.75,
+          "enc_fps": 0.0148,
+          "dec_fps": 1.15,
+          "ent_ms": 781.67,
+          "syn_ms": 78.41,
+          "syn_fps": 12.75
+        },
+        {
+          "param": "lam=4.0e-04",
+          "bytes": 13507,
+          "net_arm_bytes": 1726,
+          "latent_bytes": 11762,
+          "bpp": 1.758724,
+          "psnr_rgb": 30.377,
+          "psnr_y": 31.87,
+          "ssim": 0.89863,
+          "step0_psnr": 11.55,
+          "enc_sec": 67.75,
+          "enc_fps": 0.0148,
+          "dec_fps": 1.16,
+          "ent_ms": 789.68,
+          "syn_ms": 59.35,
+          "syn_fps": 16.85
+        },
+        {
+          "param": "lam=1.2e-04",
+          "bytes": 15446,
+          "net_arm_bytes": 1711,
+          "latent_bytes": 13716,
+          "bpp": 2.011198,
+          "psnr_rgb": 31.5896,
+          "psnr_y": 34.018,
+          "ssim": 0.93702,
+          "step0_psnr": 11.38,
+          "enc_sec": 67.77,
+          "enc_fps": 0.0148,
+          "dec_fps": 1.17,
+          "ent_ms": 785.22,
+          "syn_ms": 56.87,
+          "syn_fps": 17.58
+        }
+      ],
+      "bd_rate_psnr_pct": {
+        "jpeg_444": 19.49,
+        "jxl_444": 66.61,
+        "hevc_444": 47.26,
+        "av1_444": 126.04
+      },
+      "bd_rate_ssim_pct": {
+        "jpeg_444": 22.47,
+        "jxl_444": 87.96,
+        "hevc_444": 49.8,
+        "av1_444": 96.46
+      },
+      "verdict": "BELOW_JPEG_444"
+    },
+    "still_phone": {
+      "wall_sec": 66.4,
+      "points": [
+        {
+          "param": "lam=4.0e-03",
+          "bytes": 7402,
+          "net_arm_bytes": 1707,
+          "latent_bytes": 5676,
+          "bpp": 0.963802,
+          "psnr_rgb": 27.6269,
+          "psnr_y": 28.4655,
+          "ssim": 0.83302,
+          "step0_psnr": 11.39,
+          "enc_sec": 64.39,
+          "enc_fps": 0.0155,
+          "dec_fps": 1.33,
+          "ent_ms": 643.83,
+          "syn_ms": 95.79,
+          "syn_fps": 10.44
+        },
+        {
+          "param": "lam=1.2e-03",
+          "bytes": 8707,
+          "net_arm_bytes": 1707,
+          "latent_bytes": 6981,
+          "bpp": 1.133724,
+          "psnr_rgb": 29.4219,
+          "psnr_y": 31.1331,
+          "ssim": 0.90359,
+          "step0_psnr": 11.74,
+          "enc_sec": 64.96,
+          "enc_fps": 0.0154,
+          "dec_fps": 1.1,
+          "ent_ms": 838.85,
+          "syn_ms": 60.26,
+          "syn_fps": 16.6
+        },
+        {
+          "param": "lam=4.0e-04",
+          "bytes": 12550,
+          "net_arm_bytes": 1708,
+          "latent_bytes": 10823,
+          "bpp": 1.634115,
+          "psnr_rgb": 29.9055,
+          "psnr_y": 32.6086,
+          "ssim": 0.90763,
+          "step0_psnr": 11.26,
+          "enc_sec": 65.63,
+          "enc_fps": 0.0152,
+          "dec_fps": 1.39,
+          "ent_ms": 638.62,
+          "syn_ms": 67.33,
+          "syn_fps": 14.85
+        },
+        {
+          "param": "lam=1.2e-04",
+          "bytes": 12016,
+          "net_arm_bytes": 1713,
+          "latent_bytes": 10284,
+          "bpp": 1.564583,
+          "psnr_rgb": 32.19,
+          "psnr_y": 34.1715,
+          "ssim": 0.93336,
+          "step0_psnr": 11.17,
+          "enc_sec": 65.23,
+          "enc_fps": 0.0153,
+          "dec_fps": 1.22,
+          "ent_ms": 748.3,
+          "syn_ms": 62.4,
+          "syn_fps": 16.02
+        }
+      ],
+      "bd_rate_psnr_pct": {
+        "jpeg_444": 58.16,
+        "jxl_444": 117.49,
+        "hevc_444": 103.55,
+        "av1_444": 232.19
+      },
+      "bd_rate_ssim_pct": {
+        "jpeg_444": 44.24,
+        "jxl_444": null,
+        "hevc_444": 122.18,
+        "av1_444": 204.59
+      },
+      "verdict": "BELOW_JPEG_444"
+    },
+    "still_screen": {
+      "wall_sec": 66.0,
+      "points": [
+        {
+          "param": "lam=4.0e-03",
+          "bytes": 5517,
+          "net_arm_bytes": 1712,
+          "latent_bytes": 3786,
+          "bpp": 0.718359,
+          "psnr_rgb": 29.7215,
+          "psnr_y": 31.35,
+          "ssim": 0.91411,
+          "step0_psnr": 8.51,
+          "enc_sec": 64.4,
+          "enc_fps": 0.0155,
+          "dec_fps": 1.68,
+          "ent_ms": 517.53,
+          "syn_ms": 63.39,
+          "syn_fps": 15.77
+        },
+        {
+          "param": "lam=1.2e-03",
+          "bytes": 12248,
+          "net_arm_bytes": 1728,
+          "latent_bytes": 10501,
+          "bpp": 1.594792,
+          "psnr_rgb": 29.5552,
+          "psnr_y": 31.8879,
+          "ssim": 0.88367,
+          "step0_psnr": 7.51,
+          "enc_sec": 64.99,
+          "enc_fps": 0.0154,
+          "dec_fps": 1.4,
+          "ent_ms": 608.24,
+          "syn_ms": 97.22,
+          "syn_fps": 10.29
+        },
+        {
+          "param": "lam=4.0e-04",
+          "bytes": 10064,
+          "net_arm_bytes": 1724,
+          "latent_bytes": 8321,
+          "bpp": 1.310417,
+          "psnr_rgb": 31.8936,
+          "psnr_y": 33.7995,
+          "ssim": 0.92765,
+          "step0_psnr": 8.66,
+          "enc_sec": 65.34,
+          "enc_fps": 0.0153,
+          "dec_fps": 1.45,
+          "ent_ms": 621.03,
+          "syn_ms": 58.61,
+          "syn_fps": 17.06
+        },
+        {
+          "param": "lam=1.2e-04",
+          "bytes": 8358,
+          "net_arm_bytes": 1725,
+          "latent_bytes": 6614,
+          "bpp": 1.088281,
+          "psnr_rgb": 29.4148,
+          "psnr_y": 31.8562,
+          "ssim": 0.8925,
+          "step0_psnr": 8.85,
+          "enc_sec": 63.32,
+          "enc_fps": 0.0158,
+          "dec_fps": 1.26,
+          "ent_ms": 674.38,
+          "syn_ms": 104.68,
+          "syn_fps": 9.55
+        }
+      ],
+      "bd_rate_psnr_pct": {
+        "jpeg_444": -11.69,
+        "jxl_444": 53.81,
+        "hevc_444": 28.15,
+        "av1_444": 150.09
+      },
+      "bd_rate_ssim_pct": {
+        "jpeg_444": -6.02,
+        "jxl_444": null,
+        "hevc_444": null,
+        "av1_444": null
+      },
+      "verdict": "BEATS_JPEG_444"
+    }
+  },
+  "total_wall_sec": 224.1
+}

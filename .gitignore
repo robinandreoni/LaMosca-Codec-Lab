@@ -1,0 +1,50 @@
+# Credenziali & Dati Sensibili
+.env
+.env.local
+*.session
+*.session-journal
+*.secret_key
+*.keystore
+*.jks
+
+# Media privati / File compressi pesanti di test
+sample_media/
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.wav
+*.mp3
+*.lmv
+*.lmvq*
+*.lm3c
+*.lm3a
+*.lm3w
+*.lm3x
+*.lm4c
+*.lm4w
+*.lmg*
+*.pt
+*.onnx
+*.npz
+
+# Cache e Database di Runtime
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# File Temporanei OS / IDE
+.DS_Store
+Thumbs.db
+ehthumbs.db
+.vscode/
+.idea/
